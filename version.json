@@ -1,10 +1,10 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "sitios": [
     "*://*.disneyplus.com/*",
     "*://*.primevideo.com/*",
     "*://*.amazon.es/*gp/video/*",
     "*://*.amazon.com/*gp/video/*"
   ],
-  "cambios": "Primera versión que instala la aplicación"
+  "cambios": "Reanuda el vídeo en pausa cuando lo pide el programa local."
 }
