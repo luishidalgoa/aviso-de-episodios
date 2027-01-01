@@ -1,5 +1,5 @@
 {
-  "version": "1.8.4",
+  "version": "1.8.5",
   "sitios": [
     "*://*.disneyplus.com/*",
     "*://*.primevideo.com/*",
@@ -8,5 +8,5 @@
     "*://www.hbomax.com/*",
     "*://www.netflix.com/*"
   ],
-  "cambios": "Reconoce las series cuyo nombre aparece como logotipo."
+  "cambios": "Reconoce las temporadas que llevan el nombre de la serie."
 }
