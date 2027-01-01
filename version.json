@@ -1,10 +1,12 @@
 {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "sitios": [
     "*://*.disneyplus.com/*",
     "*://*.primevideo.com/*",
     "*://*.amazon.es/*gp/video/*",
-    "*://*.amazon.com/*gp/video/*"
+    "*://*.amazon.com/*gp/video/*",
+    "*://www.hbomax.com/*",
+    "*://www.netflix.com/*"
   ],
-  "cambios": "Puede ofrecerte añadir a tu lista series y películas desde más fichas."
+  "cambios": "Reconoce más sitios de series y películas y despeja la pantalla al final de cada capítulo."
 }
