@@ -1,5 +1,5 @@
 {
-  "version": "1.8.3",
+  "version": "1.8.4",
   "sitios": [
     "*://*.disneyplus.com/*",
     "*://*.primevideo.com/*",
@@ -8,5 +8,5 @@
     "*://www.hbomax.com/*",
     "*://www.netflix.com/*"
   ],
-  "cambios": "Reconoce las fichas abiertas sin recargar la página."
+  "cambios": "Reconoce las series cuyo nombre aparece como logotipo."
 }
