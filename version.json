@@ -1,5 +1,5 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "sitios": [
     "*://*.disneyplus.com/*",
     "*://*.primevideo.com/*",
@@ -8,5 +8,5 @@
     "*://www.hbomax.com/*",
     "*://www.netflix.com/*"
   ],
-  "cambios": "Reconoce más sitios de series y películas y despeja la pantalla al final de cada capítulo."
+  "cambios": "Reconoce las fichas abiertas desde el buscador y las direcciones con idioma."
 }
