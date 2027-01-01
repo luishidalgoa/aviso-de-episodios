@@ -1,10 +1,10 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "sitios": [
     "*://*.disneyplus.com/*",
     "*://*.primevideo.com/*",
     "*://*.amazon.es/*gp/video/*",
     "*://*.amazon.com/*gp/video/*"
   ],
-  "cambios": "En la página de una película puede ofrecerte añadirla a tu lista."
+  "cambios": "Puede ofrecerte añadir a tu lista series y películas desde más fichas."
 }
