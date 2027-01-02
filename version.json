@@ -1,5 +1,5 @@
 {
-  "version": "1.8.6",
+  "version": "1.8.7",
   "sitios": [
     "*://*.disneyplus.com/*",
     "*://*.primevideo.com/*",
@@ -8,5 +8,5 @@
     "*://www.hbomax.com/*",
     "*://www.netflix.com/*"
   ],
-  "cambios": "Reconoce las series de una sola temporada que no la indican."
+  "cambios": "Reconoce la tarjeta y el botón de siguiente capítulo que se habían quedado sin detectar."
 }
