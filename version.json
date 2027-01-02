@@ -1,5 +1,5 @@
 {
-  "version": "1.8.5",
+  "version": "1.8.6",
   "sitios": [
     "*://*.disneyplus.com/*",
     "*://*.primevideo.com/*",
@@ -8,5 +8,5 @@
     "*://www.hbomax.com/*",
     "*://www.netflix.com/*"
   ],
-  "cambios": "Reconoce las temporadas que llevan el nombre de la serie."
+  "cambios": "Reconoce las series de una sola temporada que no la indican."
 }
