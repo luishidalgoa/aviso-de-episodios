@@ -1,5 +1,5 @@
 {
-  "version": "1.8.7",
+  "version": "1.9.0",
   "sitios": [
     "*://*.disneyplus.com/*",
     "*://*.primevideo.com/*",
@@ -8,5 +8,5 @@
     "*://www.hbomax.com/*",
     "*://www.netflix.com/*"
   ],
-  "cambios": "Reconoce la tarjeta y el botón de siguiente capítulo que se habían quedado sin detectar."
+  "cambios": "En la pantalla que sale al terminar, sigue el vídeo a tamaño completo. Comprobaciones internas de funcionamiento."
 }
